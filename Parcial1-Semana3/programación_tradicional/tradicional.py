@@ -1,3 +1,5 @@
+# Programacion tradicional
+# Funcion para registrar una mascota
 def registrar_mascota():
     print("***REGISTRO DE MASCOTA***")
 
@@ -7,12 +9,14 @@ def registrar_mascota():
 
     return nombre, especie, edad
 
+# Funcion para mostrar la informacion
 def mostrar_informacion(nombre, especie, edad):
     print("\n***INFORMACION DE LA MASCOTA***")
     print("Nombre:", nombre)
     print("Especie:", especie)
     print("Edad:", edad, "años")
 
+# Programa principal
 nombre, especie, edad = registrar_mascota()
 mostrar_informacion(nombre, especie, edad)
 
